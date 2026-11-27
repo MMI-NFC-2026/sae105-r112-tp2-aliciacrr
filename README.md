@@ -1,6 +1,6 @@
-Nom :
-Prénom :
-URL Netlify :
+Nom : CARRIERO
+Prénom : Alicia
+URL Netlify : https://chipper-queijadas-657223.netlify.app
 
 État initial : le bouton 🍔 ne fait rien, et la <nav> s'affiche en permanence sous le bouton (en double). On cherche à mettre en place un menu avec `popover`.
 
@@ -191,7 +191,7 @@ L'usage de la virgule permet de regrouper deux sélecteurs pour la même règle 
 
 - recherchez : `motion`
 
-# Compréhension
+
 
 Ajouter à votre code des commentaires reprenant les explications données dans ce fichier.
 
