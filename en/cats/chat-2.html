@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cat 2</title>
+  <link rel="stylesheet" href="../../src/css/styles.css">
+</head>
+<body>
+  <button class="burger" popovertarget="main-menu">Menu</button>
+
+  <nav id="main-menu" class="menu" popover>
+    <button class="burger burger--close" popovertarget="main-menu" popovertargetaction="hide">Close</button>
+    <h4>Menu</h4>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li>
+        <a href="index.html">Cats</a>
+        <ul>
+          <li><a href="chat-1.html">Cat 1</a></li>
+          <li><a href="chat-2.html">Cat 2</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="../dogs/index.html">Dogs</a>
+        <ul>
+          <li><a href="../dogs/chien-1.html">Dog 1</a></li>
+          <li><a href="../dogs/chien-2.html">Dog 2</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <h1>Cat 2</h1>
+  <img class="media media--fullwidth" src="../../public/img/cats/Cat_Sphynx._Kittens._img_11.jpg" alt="Sphynx kittens">
+  <p><a href="../../fr/cats/chat-2.html" onclick="document.cookie = 'nf_lang=fr; path=/; SameSite=Strict'">Version française</a></p>
+</body>
+</html>
